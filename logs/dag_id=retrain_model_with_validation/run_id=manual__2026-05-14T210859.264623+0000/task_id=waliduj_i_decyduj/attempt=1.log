@@ -1,0 +1,25 @@
+[2026-05-14T21:09:05.265+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-14T21:09:05.281+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: retrain_model_with_validation.waliduj_i_decyduj manual__2026-05-14T21:08:59.264623+00:00 [queued]>
+[2026-05-14T21:09:05.288+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: retrain_model_with_validation.waliduj_i_decyduj manual__2026-05-14T21:08:59.264623+00:00 [queued]>
+[2026-05-14T21:09:05.289+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-05-14T21:09:05.304+0000] {taskinstance.py:2889} INFO - Executing <Task(BranchPythonOperator): waliduj_i_decyduj> on 2026-05-14 21:08:59.264623+00:00
+[2026-05-14T21:09:05.312+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=226) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-05-14T21:09:05.315+0000] {standard_task_runner.py:72} INFO - Started process 256 to run task
+[2026-05-14T21:09:05.314+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'retrain_model_with_validation', 'waliduj_i_decyduj', 'manual__2026-05-14T21:08:59.264623+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/retrain_model_dag.py', '--cfg-path', '/tmp/tmplh_6c5s7']
+[2026-05-14T21:09:05.317+0000] {standard_task_runner.py:105} INFO - Job 10: Subtask waliduj_i_decyduj
+[2026-05-14T21:09:05.378+0000] {task_command.py:467} INFO - Running <TaskInstance: retrain_model_with_validation.waliduj_i_decyduj manual__2026-05-14T21:08:59.264623+00:00 [running]> on host bdff41e27e73
+[2026-05-14T21:09:05.458+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='retrain_model_with_validation' AIRFLOW_CTX_TASK_ID='waliduj_i_decyduj' AIRFLOW_CTX_EXECUTION_DATE='2026-05-14T21:08:59.264623+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-14T21:08:59.264623+00:00'
+[2026-05-14T21:09:05.460+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-05-14T21:09:05.473+0000] {baseoperator.py:421} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-05-14T21:09:05.575+0000] {logging_mixin.py:190} INFO - Nowy model NIE jest lepszy (acc: 1.000 <= stary: 1.000), pozostawiam stary
+[2026-05-14T21:09:05.576+0000] {python.py:240} INFO - Done. Returned value was: koniec
+[2026-05-14T21:09:05.577+0000] {branch.py:38} INFO - Branch into koniec
+[2026-05-14T21:09:05.578+0000] {skipmixin.py:230} INFO - Following branch ('koniec',)
+[2026-05-14T21:09:05.589+0000] {skipmixin.py:278} INFO - Skipping tasks [('wdroz_model', -1)]
+[2026-05-14T21:09:05.624+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-05-14T21:09:05.625+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=retrain_model_with_validation, task_id=waliduj_i_decyduj, run_id=manual__2026-05-14T21:08:59.264623+00:00, execution_date=20260514T210859, start_date=20260514T210905, end_date=20260514T210905
+[2026-05-14T21:09:05.651+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-14T21:09:05.675+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-05-14T21:09:05.678+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
